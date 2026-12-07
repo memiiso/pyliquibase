@@ -20,7 +20,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "JPype1>=1.6,<1.8",
+    "JPype1>=1.6,<1.9",
     "tqdm>=4.67.1,<4.71.0"
 ]
 
